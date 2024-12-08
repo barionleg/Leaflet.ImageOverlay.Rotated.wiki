@@ -11,3 +11,7 @@ https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/demo.html
 opacity 90%
 
 ![image](https://github.com/user-attachments/assets/7b0b4985-4c6e-4cd4-91a9-22f581c929a0)
+
+https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/mindex.html
+
+![image](https://github.com/user-attachments/assets/06716adb-6302-4bee-998f-d0551b241f2b)

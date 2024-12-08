@@ -1,6 +1,9 @@
 [Welcome to the Leaflet.ImageOverlay.Rotated wiki!
 ](https://github.com/barionleg/Leaflet.ImageOverlay.Rotated/wiki/)
 
+fjärde:         point4 = L.latLng(48.819298, 2.480421);
+
+
 https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/demo.html
 
 ![image](https://github.com/user-attachments/assets/92ed53d9-6658-4caf-8243-9b4e36e1d69d)

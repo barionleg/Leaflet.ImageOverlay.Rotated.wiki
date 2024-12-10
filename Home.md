@@ -20,3 +20,8 @@ https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/cindex.html
 
 ![image](https://github.com/user-attachments/assets/d5a0db52-5085-419b-a531-9462536d6dc9)
 
+
+https://leafletjs.com/examples/zoom-levels/
+
+
+

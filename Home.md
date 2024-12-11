@@ -24,4 +24,11 @@ https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/cindex.html
 https://leafletjs.com/examples/zoom-levels/
 
 
+https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/interval.html
+
+
+![image](https://github.com/user-attachments/assets/62b17e31-05ec-44e9-b1f6-fd9aa54fc5f5)
+
+
+![image](https://github.com/user-attachments/assets/1a1fef75-a67d-4ae7-aa70-86346bee22ad)
 

@@ -32,3 +32,14 @@ https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/interval.html
 
 ![image](https://github.com/user-attachments/assets/1a1fef75-a67d-4ae7-aa70-86346bee22ad)
 
+
+https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/csirap.html
+
+![image](https://github.com/user-attachments/assets/838ec302-5788-4194-8f29-35cf37d25c76)
+
+
+https://barionleg.github.io/Leaflet.ImageOverlay.Rotated/dqbrhain.html
+
+![image](https://github.com/user-attachments/assets/7b977c4c-ebcb-4128-969c-c5791fd20fef)
+
+
